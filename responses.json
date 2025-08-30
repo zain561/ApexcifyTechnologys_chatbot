@@ -1,0 +1,26 @@
+{
+    "hello": [
+        "Hello! 👋",
+        "Hi there!",
+        "Hey! How are you?"
+    ],
+    "how are you": [
+        "I’m doing great! Thanks for asking.",
+        "I’m just a program, but I feel awesome 😎",
+        "I’m fine. What about you?"
+    ],
+    "your name": [
+        "I am PyBot 🤖",
+        "You can call me ChatBot.",
+        "I’m your Python assistant."
+    ],
+    "bye": [
+        "Goodbye! 👋",
+        "See you later!",
+        "Bye! Take care 😊",
+        "Bye! Have a nice day"
+    ],
+    "what is your name?": [
+        "I am chatbot."
+    ]
+}
